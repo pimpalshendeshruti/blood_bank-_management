@@ -1,0 +1,11 @@
+@charset  	"UTF-8";
+
+body{
+    background: url(/BloodBank/src/main/resources/static/images/small.jpeg);
+    background-size: cover;
+    color: white;
+    font-family: 'Montserrat', sans-serif ;
+    border-style: solid;
+    border-color: brown;
+}
+
